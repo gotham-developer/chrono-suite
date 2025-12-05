@@ -1,0 +1,76 @@
+/* Base surface */
+body {
+    background: #f7f2fa;
+    /* M3 surface */
+}
+
+/* Material-3–like color tokens */
+:root {
+    --m3-primary: #6750a4;
+    --m3-on-primary: #ffffff;
+    --m3-secondary: #625b71;
+    --m3-surface: #ffffff;
+}
+
+/* Bootstrap primary overrides (optional, keeps ecosystem intact) */
+.btn-primary {
+    background-color: var(--m3-primary);
+    border-color: var(--m3-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #57408f;
+    border-color: #57408f;
+}
+
+/* Outline style aligned with primary */
+.btn-outline-primary {
+    color: var(--m3-primary);
+    border-color: var(--m3-primary);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background-color: rgba(103, 80, 164, 0.08);
+    color: var(--m3-primary);
+}
+
+/* Date input focus */
+input.form-control:focus {
+    border-color: var(--m3-primary);
+    box-shadow: 0 0 0 0.15rem rgba(103, 80, 164, 0.25);
+}
+
+/* Input group */
+.input-group-text {
+    background: #f8f9fa;
+}
+
+/* Generic card style for main content */
+.cs-card {
+    background: var(--m3-surface);
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+/* Small metric chips */
+.cs-chip {
+    border-radius: 999px;
+    font-size: 0.8rem;
+    padding: 0.25rem 0.75rem;
+    background-color: rgba(103, 80, 164, 0.08);
+    color: var(--m3-primary);
+}
+
+/* Feature section header */
+.cs-section-title {
+    font-weight: 600;
+    color: var(--m3-secondary);
+}
+
+/* Light tweaks to primary/secondary buttons */
+.btn-light:hover {
+    background: #f0f0f0 !important;
+}
